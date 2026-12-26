@@ -1,0 +1,196 @@
+/* 表情反应：气泡反应标签 / 表情选择面板 / 满屏飘特效（取自站点B样式） */
+        .message-bubble-wrap {
+            position: relative;
+            display: inline-flex;
+            max-width: 100%;
+        }
+        /* 閸欏秴绨茬亸蹇旂垼缁涙拝绱版担宥囩枂鐠虹喓娼�"鏉╂瑦娼☉鍫熶紖閺勵垵鐨濋崣鎴犳畱"鐠у府绱濇稉宥堢閻偓"鐠嬩胶鍋ｉ惃鍕冀鎼达拷"鐠ф壋鈧柡鈧拷
+           閻€劍鍩涢崣鎴犳畱濞戝牊浼呴崶鍝勭暰鐠愭潙婀锔跨瑓鐟欐帪绱濆锕侇潡閸欐垹娈戝☉鍫熶紖閸ュ搫鐣剧拹鏉戞躬閸欏厖绗呯憴鎺炵礉楠炴湹绗栧鈧鏃€鍦烘径鏍︽櫠婢舵碍甯规稉鈧悙鐧哥礉
+           闁灝鍘ら崡鈥虫躬濮樻梹鍦洪崘鍛櫠閹糕€茬秶閺傚洤鐡ч妴鍌氼啍鎼达箒绐￠惈鈧崘鍛啇閹炬垵绱戦敍鍫滅瑝閺勵垰娴愮€规艾娓鹃悙鐧哥礆閿涘本娅橀柅锟� emoji 閸滃矂顤侀弬鍥х摟闁垝绗夋导姘愁潶鐟佷焦甯€閵嗭拷 */
+        .message-reaction-badge {
+            position: absolute;
+            bottom: -9px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: auto;
+            padding: 2px 7px;
+            white-space: nowrap;
+            font-size: 14px;
+            line-height: 1.3;
+            /* 閸楀﹪鈧繑妲戝В娑氬箵閻犲啫绨抽敍宀冣偓灞肩瑝閺勵垰鐤勮箛鍐閸фせ鈧柡鈧梻鏁ら幋閿嬪床娴滃棗顥嗙痪鍝ヨ閼冲本娅欓弮鏈电瑝娴兼碍妯夊妤€绶㈢粣浣稿帎閿涳拷
+               color-mix 閻╁瓨甯撮崷銊у箛閺堝娈� --secondary-bg 娑撳﹤浠涢柅蹇旀鎼达附璐╅崥鍫礉濞村懓澹�/濞ｈ精澹婂Ο鈥崇础閸掑洦宕查弮鍫曨杹閼硅弓绱伴懛顏勫З鐠虹喓娼冮幑顫礉
+               娑撳秶鏁ゆ０婵嗩樆缂佸瓨濮㈡稉鈧總锟� rgb 閸掑棝鍣洪崣姗€鍣� */
+            background-color: color-mix(in srgb, var(--secondary-bg) 62%, transparent);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            border-radius: 999px;
+            box-shadow: var(--shadow);
+            z-index: 1;
+            cursor: pointer;
+        }
+        /* 缁撅拷 emoji閿涘牅绗夐崥顐ｅ閸欙拷/鐎涙鐦濇潻娆庣昂妫版粍鏋冪€涙澹掑浣哥摟缁楋讣绱氶悽銊ユ妇瑜般垹绨抽敍宀勵杹閺傚洤鐡�/閼奉亜鐣炬稊澶嬪閹恒儴銆冮幆锟�
+           鏉╂ɑ妲搁悽銊ょ瑐闂堛垽鍋呯粔宥堝厡閸ュ﹤鑸伴垾鏂衡偓鏂挎妇瑜般垹绨崇€逛粙鐝崘娆愵劥閵嗕椒绗夐梾蹇撳敶鐎硅鎷哄鈧敍灞惧娴犮儱褰х紒娆戞埂閻ㄥ嫬褰ч張澶夌娑撱倓閲滅€涙顑侀惃锟�
+           emoji 閻㈩煉绱辨０婊勬瀮鐎涙娅橀柆宥嗙槷鏉堝啴鏆遍敍宀€鈥栨總妤€娓捐ぐ顫窗閹跺﹤鍞寸€硅灏嬮崣妯鸿埌閿涘本澧嶆禒銉ф埛缂侇叀铔嬮懗璺烘抄瑜般垼鍤滈柅鍌氱安鐎硅棄瀹� */
+        .message-reaction-badge.reaction-badge-emoji {
+            width: 26px;
+            height: 26px;
+            padding: 0;
+            border-radius: 50%;
+            font-size: 15px;
+            /* 鍦嗗舰 emoji 搴曟洿閫忔槑涓€鐐癸紙鍘熸潵鏄� 62%锛� */
+            background-color: color-mix(in srgb, var(--secondary-bg) 35%, transparent);
+        }
+        /* 閻愮懓鍤悜顓炲隘濮ｆ棁鍊濋惇鑲╂箙閸掓壆娈戦懗璺烘抄閼煎啫娲块崘宥呫亣娑撯偓閸﹀牞绱欏鈧径鏍ㄥ⒖6px閿涘绱濇潻娆愮壉閹靛瀵氶悙鍦畱閺冭泛鈧瑥鎳℃稉顓犲芳閺囨挳鐝敍锟�
+           娑撳秴顔愰弰鎾虫礈娑撳搫妯婃稉鈧悙鍦仯鐏忚鲸绱￠悙鐟板煂娑撳娼伴惃鍕毜濞夆槄绱欑拠顓㈢叾閺夛拷/缁俱垹瀵�/閸ュ墽澧�/鐞涖劍鍎忛崠鍜冪礆娑擄拷 */
+        .message-reaction-badge::before {
+            content: '';
+            position: absolute;
+            inset: -6px;
+        }
+        /* 娑撳秴鍟€閻拷"娑撯偓閺壜ょ珶鐠愬娼冪憴鎺嬧偓浣哥窔閸欙缚绔存潏褰掓毐"閻ㄥ嫭鏌熷蹇ョ礄閸愬懎顔愰梹澶哥啊娴兼碍鏆ｆ稉顏勭窔娑撯偓娓氀勭拨閸戝搫鐫嗛獮鏇礆閿涳拷
+           閺€瑙勫灇鐠佲晜鐖ｇ粵鍓ф畱娑擃厼绺鹃悙瑙勵劀婵傝棄宕遍崷銊︾毜濞夛紕娈戝锔跨瑓鐟欙拷/閸欏厖绗呯憴鎺炵礉閸愬懎顔愰崣姗€鏆遍惃鍕閸婃瑦妲告稉銈堢珶鐎靛湱袨閸︽澘绶氭径鏍ㄥ⒖閿涳拷
+           濠с垹鍤仦蹇撶閻ㄥ嫭顩ч悳鍥х毈娴滃棗绶㈡径姘モ偓锟�--badge-safe-shift 閺勶拷 JS 閸︺劍鐎粩顖涘剰閸愬吀绗呴敍鍫ｃ€冮幆鍛拱闊偄姘ㄥ鍫ユ毐閿涳拷
+           闁插繐鍤弶銉ㄧ箷閺勵垯绱扮搾鍛毉鐏炲繐绠烽弮璁圭礉閸愬秹顤傛径鏍т粵閻ㄥ嫪绔村▎锛勭眰閸嬪骏绱濈憴锟� _clampReactionBadges */
+        .message-wrapper.sent .message-reaction-badge {
+            left: 0;
+            transform: translateX(calc(-50% + var(--badge-safe-shift, 0px)));
+        }
+        .message-wrapper.received .message-reaction-badge {
+            right: 0;
+            transform: translateX(calc(50% + var(--badge-safe-shift, 0px)));
+        }
+
+        /* 闂€鎸庡瘻闂堛垺婢橀敍姘鐞涘苯娴愮€癸拷 8 娑擃亝鐗哥€涙劧绱�7娑擃亜鐖堕悽銊ュ冀鎼达拷 + 娑撯偓娑擄拷"+"閿涘鈧倻鍋�"+"娑斿鎮楅崝鐘辩瑐
+           .reaction-picker-popup-expanded閿涘苯褰夐幋鎰讲濠婃艾濮╅惃鍕暚閺佺銆冮幆鍛般€冮敍鍫濇儓"閺堚偓鏉╂垳濞囬悽銊⑩偓婵嗗瀻缂佸嫸绱氶敍锟�
+           閺嶇厧鐡欐径褍鐨妴浣圭槨鐞涘奔閲滈弫浼村厴娑撳秴褰夐敍灞藉涧閺勵垰鍞寸€圭懓褰夋径姘モ偓渚€娼伴弶鍨綁妤傦拷 */
+        .reaction-picker-popup {
+            position: fixed;
+            z-index: 99999;
+            display: grid;
+            grid-template-columns: repeat(8, 34px);
+            gap: 4px;
+            padding: 8px;
+            background-color: var(--secondary-bg);
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+        }
+        .reaction-picker-popup-expanded {
+            max-height: min(320px, 60vh);
+            overflow-y: auto;
+        }
+        .reaction-picker-item {
+            width: 34px;
+            height: 34px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: background-color 0.15s ease;
+        }
+        .reaction-picker-item:hover {
+            background-color: var(--border-color);
+        }
+        .reaction-picker-more {
+            color: var(--text-secondary);
+            font-size: 14px;
+        }
+        .reaction-picker-section-label {
+            grid-column: 1 / -1;
+            font-size: 11px;
+            color: var(--text-secondary);
+            padding: 6px 2px 2px;
+        }
+
+        /* 濠娾€崇潌妞嬫ǹ銆冮幆鍛櫏閺嬫粣绱板鏃傛倖/缁€鑹板С/閻戠喕濮虫稉澶岊潚妞嬪孩鐗搁敍宀勬閺堢儤濞婃稉鈧粔宥嗘尡閺€鎾呯幢缁绢垰鐫嶇粈鐑樿癁鐏炲偊绱濇稉宥嗗閹搭亞鍋ｉ崙锟� */
+        .reaction-burst-container {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 999999;
+            overflow: hidden;
+        }
+        .reaction-burst-item {
+            position: absolute;
+            left: 0;
+            opacity: 0;
+            line-height: 1;
+            animation-fill-mode: forwards;
+            will-change: transform, opacity;
+        }
+
+        /* 閳ユ柡鈧拷 濮樻梻鎮嗛敍姘€惄缈犵瑐閸楀洨鏁ら妴灞筋樆鐏炲倶鈧稄绱濋崠鈧柅鐔风窔娑撳﹨铔嬮敍鍧檌near閿涘奔绗夐弰锟� ease-in閿涘绱濇稉宥勭窗閸戣櫣骞囪箛钘夋彥韫囪姤鍙冮惃鍕粻妞ゆ寧鍔� 閳ユ柡鈧拷 */
+        .reaction-burst-balloon {
+            bottom: -10vh;
+            animation-name: reaction-burst-rise;
+            animation-timing-function: linear;
+        }
+        @keyframes reaction-burst-rise {
+            0% {
+                transform: translateY(0);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.95;
+            }
+            85% {
+                opacity: 0.9;
+            }
+            100% {
+                transform: translateY(-118vh);
+                opacity: 0;
+            }
+        }
+        /* 瀹革箑褰搁幗鍥ㄦ啘閸楁洜瀚弨鎯ф躬閵嗗苯鍞寸仦鍌樷偓宥勭娑擃亞瀚粩瀣畱閸斻劎鏁炬稉濠忕礉閻拷 ease-in-out + 瀵邦亞骞嗛幘顓熸杹閿涳拷
+           閹藉棗鍩屾稉銈囶伂娴兼俺鍤滈悞璺哄櫤闁喎鍟€閹舵ǹ绻戦敍灞芥皑鐠虹喖鎸撻幗鍡曠閺嶇兘銆庡⿰鎴礉娑撳秳绱伴崙铏瑰箛"閸椻€茬娑撳鍟€缂佈呯敾"閻ㄥ嫭鍔呯憴澶堚偓锟�
+           鏉╂瑤绔寸仦鍌氬З閻㈡槒濡總蹇氱婢舵牕鐪伴惃鍕瑐閸楀洤濮╅悽缁樻Ц閸氬嫯鍤滈悪顒傜彌閻ㄥ嫸绱濇稉銈堢珶閸掔粯鍓伴柨娆忕磻閿涘瞼婀呯挧閿嬫降閹靛秳绗夋导姘剼閸︺劌鎮撴稉鈧弮鍫曟？閻愰€涚鐠э拷"妞わ拷"娑撯偓娑撳鈧拷 */
+        .reaction-burst-emoji {
+            display: inline-block;
+            animation-name: reaction-burst-wobble;
+            animation-timing-function: ease-in-out;
+            animation-iteration-count: infinite;
+        }
+        @keyframes reaction-burst-wobble {
+            0% { transform: translateX(0); }
+            25% { transform: translateX(var(--burst-wobble)); }
+            50% { transform: translateX(0); }
+            75% { transform: translateX(calc(var(--burst-wobble) * -1)); }
+            100% { transform: translateX(0); }
+        }
+        /* 妫版粍鏋冪€涙鐨甸悶鍐х瑩閻㈩煉绱版總妞剧鐏炲倽绐″☉鍫熶紖閸欏秴绨茬亸蹇旂垼缁涙儳鎮撳▎鍓ф畱濮ｆ稓骞撻悹鍐厡閸ュ﹤绨抽敍瀹瞐dding 閻拷 em 閼板奔绗夐弰锟�
+           閸ュ搫鐣� px閿涘苯绨抽惃鍕啍妤傛ü绱扮捄鐔烘絻閺傚洤鐡ч崘鍛啇閸滃苯缍嬮崜宥呯摟閸欑柉鍤滈柅鍌氱安閹炬垵绱戦敍灞肩瑝娴兼艾鍤悳鐗堟瀮鐎涙顫﹂幐銈呭綁瑜般垺鍨ㄩ懓鍛俺婢额亜鐨憗鍛瑝娑撳娈戦幆鍛枌 */
+        .reaction-burst-emoji-kaomoji {
+            padding: 0.28em 0.65em;
+            border-radius: 999px;
+            background-color: color-mix(in srgb, var(--secondary-bg) 62%, transparent);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            box-shadow: var(--shadow);
+        }
+
+        /* 閳ユ柡鈧拷 缁€鑹板С閿涙矮绮犳い鍫曞劥閽€鎴掔瑓閿涘苯鐢弮瀣祮 閳ユ柡鈧拷 */
+        .reaction-burst-confetti {
+            top: -10vh;
+            animation-name: reaction-burst-confetti-fall;
+            animation-timing-function: ease-in;
+        }
+        @keyframes reaction-burst-confetti-fall {
+            0% { transform: translate(0, 0) rotate(0deg); opacity: 0; }
+            8% { opacity: 1; }
+            100% { transform: translate(var(--confetti-sway), 120vh) rotate(var(--confetti-spin)); opacity: .95; }
+        }
+
+        /* 閳ユ柡鈧拷 閻戠喕濮抽敍姘矤閻愮ǹ绱戦悙鐟版倻閸ユ稑鎳嗛弫锝呯磻 閳ユ柡鈧拷 */
+        .reaction-burst-firework {
+            top: 0;
+            animation-name: reaction-burst-firework-pop;
+            animation-timing-function: cubic-bezier(.2, .8, .3, 1);
+        }
+        @keyframes reaction-burst-firework-pop {
+            0% { transform: translate(0, 0) scale(.3); opacity: 0; }
+            15% { opacity: 1; transform: translate(0, 0) scale(1); }
+            100% { transform: translate(var(--firework-tx), var(--firework-ty)) scale(.8); opacity: 0; }
+        }
+
